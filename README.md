@@ -4,6 +4,23 @@ Gerbv was originally developed as part of the
 [gEDA Project](https://www.geda-project.org/) but is now separately maintained.
 
 
+## About this fork
+
+This repository is Elephantech's fork of
+[gerbv/gerbv](https://github.com/gerbv/gerbv). This branch, `modified`, is the
+latest gerbv/gerbv release with Elephantech's fixes on top.
+
+* `modified` is rebased onto each new gerbv/gerbv release.
+* A commit of `modified` that a downstream project uses is tagged
+  `<release tag>-elephantech.<n>`, for example `v2.13.0-elephantech.1`, so that
+  the commit stays available after a rebase.
+* `develop` and `main` mirror gerbv/gerbv.
+* The fixes are submitted to gerbv/gerbv as pull requests against `develop`.
+
+Modified by Elephantech on 2026-12-16: this section was added. The rest of this
+file is unchanged from gerbv/gerbv.
+
+
 ## Download
 
 Official releases are published on [GitHub Releases][download-official].
