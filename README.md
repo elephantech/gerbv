@@ -20,12 +20,16 @@ latest gerbv/gerbv release with Elephantech's fixes on top.
 
 To add a fix:
 
-1. Create a branch from `develop`, commit the fix, and open a draft pull request
-   in this repository for review.
-2. Submit the fix to gerbv/gerbv as a pull request against `develop`.
-3. Cherry-pick the fix onto `modified`. In each file that the fix changes, add
-   or update the notice of the modification (GPLv2 section 2(a)).
-4. Tag the new commit of `modified` for the downstream project to use.
+1. Create a branch from `modified`, commit the fix, and open a pull request
+   against `modified` in this repository for review.
+2. Merge the reviewed fix into `modified`. In a separate commit, add or update
+   the notice of the modification (GPLv2 section 2(a)) in each file that the
+   fix changes.
+3. Tag the new commit of `modified` for the downstream project to use.
+4. Port the fix to a branch created from `develop`, adapting it where `develop`
+   has diverged, and open a draft pull request against `develop` in this
+   repository for review. The draft pull request is not merged here.
+5. Submit the reviewed fix to gerbv/gerbv as a pull request against `develop`.
 
 Modified by Elephantech on 2026-12-16: this section was added. The rest of this
 file is unchanged from gerbv/gerbv.
