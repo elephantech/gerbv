@@ -4,6 +4,37 @@ Gerbv was originally developed as part of the
 [gEDA Project](https://www.geda-project.org/) but is now separately maintained.
 
 
+## About the Elephantech fork
+
+This repository is Elephantech's fork of
+[gerbv/gerbv](https://github.com/gerbv/gerbv). Its default branch, `develop`, is
+gerbv/gerbv's `develop` with Elephantech's fixes merged in.
+
+* Changes in gerbv/gerbv's `develop` are merged into `develop` through pull
+  requests in this repository.
+* Each fix is submitted to gerbv/gerbv as a pull request against `develop`.
+* `main` is an old copy of gerbv/gerbv's `main` and is not updated.
+
+To add a fix:
+
+1. Create a branch from the latest commit of gerbv/gerbv's `develop` that
+   `develop` contains, and commit the fix.
+2. Create another branch on top of the fix branch. In it, add or update the
+   notice of the modification (GPLv2 section 2(a)) in each file that the fix
+   changes.
+3. Open a pull request from the second branch against `develop` for review.
+   Merge it with a merge commit, not a squash, so that the commits of the fix
+   branch stay in the history of `develop`.
+4. Submit the fix branch to gerbv/gerbv as a pull request against `develop`.
+   Keep the fix branch while the pull request is open.
+
+If the review in gerbv/gerbv changes the fix, merge the updated fix branch into
+`develop` in the same way.
+
+Modified by Elephantech on 2026-12-18: this section was added. The rest of this
+file is unchanged from gerbv/gerbv.
+
+
 ## Download
 
 Official releases are published on [GitHub Releases][download-official].
