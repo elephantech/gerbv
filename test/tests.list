@@ -20,8 +20,8 @@
 # latex-mk testsuite.  The original code was covered by a BSD license
 # but the copyright holder is releasing the version for gerbv under the GPL.
 #
-# Modified by Elephantech on 2026-09-17: tests of unary minus and unary plus in
-# aperture macro arithmetic expressions are added.
+# Modified by Elephantech on 2026-09-17 and 2026-09-18: tests of unary minus,
+# unary plus, and brackets in aperture macro arithmetic expressions are added.
 #
 #
 # Format:

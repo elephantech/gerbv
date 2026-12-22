@@ -22,9 +22,10 @@
  */
 
 /*
- * Modified by Elephantech on 2026-09-17: the arithmetic expression parser
- * handles unary minus and unary plus, which the Gerber Layer Format
- * Specification revision 2026.05 allows in aperture macros.
+ * Modified by Elephantech on 2026-09-17 and 2026-09-18: the arithmetic
+ * expression parser handles unary minus, unary plus, and brackets, which the
+ * Gerber Layer Format Specification revision 2026.05 allows in aperture
+ * macros.
  */
 
 /** \file amacro.c
