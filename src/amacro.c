@@ -21,6 +21,12 @@
  * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111 USA
  */
 
+/*
+ * Modified by Elephantech on 2026-09-17: the arithmetic expression parser
+ * handles unary minus and unary plus, which the Gerber Layer Format
+ * Specification revision 2026.05 allows in aperture macros.
+ */
+
 /** \file amacro.c
     \brief Aperture macro parsing functions
     \ingroup libgerbv
